@@ -12,8 +12,6 @@ Everything here ships with the same discipline I'd bring to a territory: scope t
 
 **[portfolio-trading-knowledge-library](https://github.com/eric-hastie/portfolio-trading-knowledge-library)** - The leader of a trading community asked me to turn 4 years of Discord history (40k screenshots, 161k messages) into a queryable knowledge library for beginners. The repo publishes the tooling and the reasoning - none of the community's data. Knowing what never leaves the CRM is part of the job.
 
-**[yt-research-toolkit](https://github.com/eric-hastie/yt-research-toolkit)** - Founders and executives say what they actually care about on podcasts and conference stages - it just never gets written down. One command turns that into a clean, citable transcript library. This is how I prep for discovery calls (and how I'd prospect with intelligence nobody else in the deal has).
-
 **[onyx-detail-collective](https://github.com/eric-hastie/onyx-detail-collective)** - A full go-to-market motion for a small business: market segmentation, 79 researched prospects ranked into a priority hit list, outreach playbook, pricing, and a 90-day plan to recurring revenue. [Live site](https://eric-hastie.github.io/onyx-detail-collective/)
 
 **[hotshot-market-entry](https://github.com/eric-hastie/hotshot-market-entry)** - Market-entry research for a small logistics venture: 50 operator interviews analyzed at scale, load-board rate benchmarking, and unit economics honest enough to kill my own favorite scenario. Discovery and qualification, applied somewhere with wheels.
